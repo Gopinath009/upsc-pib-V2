@@ -2,21 +2,27 @@ name: UPSC PIB Automation Pipeline
 
 on:
   schedule:
-    - cron: '0 4,12 * * *' # Yeh roz Indian Time ke hisaab se subah 9:30 AM aur shaam 5:30 PM chalega
-  workflow_dispatch: # Isse tum GitHub par button dabakar manual bhi chala sakte ho
+    - cron: '0 4,12 * * *'
+  workflow_dispatch:
+
+# 🔐 YEH HAI MAGIC LINE JO ERROR 128 KO FIX KAREGI (Write Permission)
+permissions:
+  contents: write
 
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
 
     steps:
+    # ⬆️ WARNING FIX: v3 ko v4 kar diya
     - name: Checkout Repository
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4 
 
+    # ⬆️ WARNING FIX: v3 ko v4 kar diya
     - name: Setup Node.js
-      uses: actions/setup-node@v3
+      uses: actions/setup-node@v4
       with:
-        node-version: '18' # Ya wo version jo tum use kar rahe ho
+        node-version: '20' 
 
     - name: Install Dependencies
       run: npm install
