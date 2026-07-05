@@ -5,8 +5,8 @@ const path = require('path');
 const { initializeApp, cert } = require('firebase-admin/app');
 const { getFirestore } = require('firebase-admin/firestore');
 
-// ⚠️ DHYAN DEIN: Apni Firebase JSON key ka sahi naam aur path yahan check kar lena
-const serviceAccount = require("E:/upsc-pib-V2/serviceAccountKey.json");
+// Purana: require("E:/upsc-pib-V2/serviceAccountKey.json");
+const serviceAccount = require("../serviceAccountKey.json"); // Naya path
 
 // Naye tarike se Firebase initialize karna (Ab error nahi aayega)
 initializeApp({

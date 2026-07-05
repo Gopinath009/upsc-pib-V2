@@ -1,0 +1,40 @@
+name: UPSC PIB Automation Pipeline
+
+on:
+  schedule:
+    - cron: '0 4,12 * * *' # Yeh roz Indian Time ke hisaab se subah 9:30 AM aur shaam 5:30 PM chalega
+  workflow_dispatch: # Isse tum GitHub par button dabakar manual bhi chala sakte ho
+
+jobs:
+  run-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v3
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v3
+      with:
+        node-version: '18' # Ya wo version jo tum use kar rahe ho
+
+    - name: Install Dependencies
+      run: npm install
+
+    - name: Setup Firebase Service Account
+      run: |
+        echo '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' > serviceAccountKey.json
+
+    - name: Run UPSC Automation Pipeline
+      env:
+        CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+        LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
+      run: node scripts/0-run-all.js
+
+    - name: Commit and Push Updated Memory File (processed-prids.json)
+      run: |
+        git config --global user.name "github-actions[bot]"
+        git config --global user.email "github-actions[bot]@users.noreply.github.com"
+        git add processed-prids.json fetched-articles.json filtered-articles.json final-summary-data.json
+        git commit -m "Auto-update: Memory and extracted data [skip ci]" || echo "No changes to commit"
+        git push

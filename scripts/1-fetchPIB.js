@@ -26,9 +26,9 @@ async function fetchAllReleases() {
     console.log(`🧠 Database Memory: Pehle se ${existingPrids.size} articles processed hain.`);
     
     const browser = await puppeteer.launch({
-        headless: false, 
-        args: ['--start-maximized', '--no-sandbox']
-    });
+    headless: true, // Ise true karna zaroori hai
+    args: ['--no-sandbox', '--disable-setuid-sandbox'] // Yeh args bhi daal dena
+});
     
     const page = await browser.newPage();
     await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36');
