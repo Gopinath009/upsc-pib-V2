@@ -18,11 +18,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    # ⬆️ WARNING FIX: v3 ko v4 kar diya
     - name: Checkout Repository
       uses: actions/checkout@v4 
 
-    # ⬆️ WARNING FIX: v3 ko v4 kar diya
     - name: Setup Node.js
       uses: actions/setup-node@v4
       with:
@@ -31,7 +29,9 @@ jobs:
     - name: Install Dependencies
       run: npm install
 
-- name: Setup Firebase Service Account
+    # 🚨 FIX 1: JSON file pipeline run hone se PEHLE banani padegi
+    # 🚨 FIX 2: Spacing bilkul theek kardi gayi hai
+    - name: Create Firebase Secret File
       run: |
         cat << 'EOF' > serviceAccountKey.json
         ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
@@ -42,7 +42,7 @@ jobs:
         CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
         LLM7_API_KEY: ${{ secrets.LLM7_API_KEY }}
       run: node scripts/0-run-all.js
-
+      
     - name: Commit and Push Updated Memory File (processed-prids.json)
       run: |
         git config --global user.name "github-actions[bot]"
