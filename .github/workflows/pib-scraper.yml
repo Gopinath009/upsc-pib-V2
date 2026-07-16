@@ -31,12 +31,12 @@ jobs:
     - name: Install Dependencies
       run: npm install
 
-    - name: Setup Firebase Service Account
+- name: Setup Firebase Service Account
       run: |
         cat << 'EOF' > serviceAccountKey.json
         ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         EOF
-        
+
     - name: Run UPSC Automation Pipeline
       env:
         CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}

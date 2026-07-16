@@ -35,7 +35,19 @@ try {
     console.log("\n▶️ [STEP 3/3] Generating AI Summaries...");
     execSync('node scripts/2-summarize.js', { stdio: 'inherit' });
 
-    console.log("\n==================================================");
+   
+
+console.log("\n▶️ [STEP 4/4] Saving Summaries to Firebase...");
+try {
+    // Apni DB save wali file ka exact naam yahan likhna (jaise 3-saveDB.js ya 4-saveDB.js)
+    execSync('node scripts/3-saveDB.js', { stdio: 'inherit' });
+} catch (error) {
+    console.error("❌ Firebase save process failed!");
+    process.exit(1);
+}
+
+
+ console.log("\n==================================================");
     console.log("✅ PIPELINE SUCCESSFULLY COMPLETED!");
     console.log("👉 Apna Dashboard check karo: http://localhost:3000");
     console.log("==================================================\n");
