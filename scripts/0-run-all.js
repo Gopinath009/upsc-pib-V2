@@ -40,6 +40,15 @@ try {
     console.log("👉 Apna Dashboard check karo: http://localhost:3000");
     console.log("==================================================\n");
 
+    // STEP 4: Saving to Database
+    console.log("\n▶️ [STEP 4/4] Saving Summaries to Firebase...");
+    try {
+        execSync('node scripts/3-saveDB.js', { stdio: 'inherit' });
+    } catch (error) {
+        console.error("❌ Firebase save process failed!");
+        process.exit(1);
+    }
+
 } catch (error) {
     console.log("\n❌ PIPELINE FAILED!");
     console.log("Koi script beech mein crash ho gayi. Upar error check karo.");

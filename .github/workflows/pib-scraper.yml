@@ -33,8 +33,10 @@ jobs:
 
     - name: Setup Firebase Service Account
       run: |
-        echo '${{ secrets.FIREBASE_SERVICE_ACCOUNT }}' > serviceAccountKey.json
-
+        cat << 'EOF' > serviceAccountKey.json
+        ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        EOF
+        
     - name: Run UPSC Automation Pipeline
       env:
         CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
