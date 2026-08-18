@@ -1,16 +1,58 @@
 [
   {
-    "prid": "2300723",
-    "title": "Aatmanirbhar Bharat: DDP notifies 6th Positive Indigenisation List of 405 strategically important items",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2300723&reg=48&lang=1",
+    "prid": "2300805",
+    "title": "UIDAI Special Drive Completes over 2 Cr Mandatory Biometric Updates (MBU) in Aadhaar for School Children, Covering around 1.6 Lakh Schools Across the Country",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2300805&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
-    "relevanceScore": 85,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Digital Infrastructure",
+    "ai_reason": "Reports a significant biometric update drive under Aadhaar, which is a critical digital identity system.",
+    "upscAngle": "Connects to Digital India, Aadhaar's role in governance, and biometric authentication systems.",
+    "potentialTrapFact": "The drive covers 1.6 lakh schools, but the exact percentage of children updated is not specified."
+  },
+  {
+    "prid": "2300822",
+    "title": "India calls for People-Centric, Implementation-Oriented Environmental Action at 12th BRICS Environment Ministers’ Meeting",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2300822&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "BRICS",
+    "ai_reason": "Discusses India's stance at BRICS Environment Ministers' Meeting, which is a high-level diplomatic event.",
+    "upscAngle": "International Relations and Bilateral Agreements",
+    "potentialTrapFact": "India's call for 'people-centric, implementation-oriented environmental action' could be misinterpreted as a policy shift."
+  },
+  {
+    "prid": "2300842",
+    "title": "Regional Rural Banks (RRBs) Record Strong Growth in Credit Delivery during FY 2025–26",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2300842&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Indigenisation",
-    "ai_reason": "New list of 405 strategically important items under DDP, significant for economic policy and defense procurement",
-    "upscAngle": "Economic policy, defense procurement, and strategic autonomy",
-    "potentialTrapFact": "The list includes 405 items, but the exact composition is not specified, making it a potential trap for misdirection in MCQs"
+    "subCategory": "Financial Institutions",
+    "ai_reason": "Reports on RRBs' credit delivery growth, which is a key economic indicator.",
+    "upscAngle": "Connects to 'Economic Development' and 'Financial Inclusion' themes.",
+    "potentialTrapFact": "The exact percentage growth figure could be misinterpreted as a direct policy impact."
+  },
+  {
+    "prid": "2300806",
+    "title": "Waste to Woods: Raichur Reclaims 22 Acres with Miyawaki Transformation",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2300806&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Environment",
+    "subCategory": "Afforestation and Reforestation",
+    "ai_reason": "Describes a Miyawaki transformation project, which is a novel afforestation technique.",
+    "upscAngle": "Sustainable Development and Environmental Conservation",
+    "potentialTrapFact": "Miyawaki method is a high-density afforestation technique that mimics natural forest ecosystems."
   }
 ]
