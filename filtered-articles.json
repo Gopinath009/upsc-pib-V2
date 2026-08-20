@@ -1,16 +1,30 @@
 [
   {
-    "prid": "2301541",
-    "title": "11.19 Lakh Pucca Houses Approved for Bihar with ₹13,427 Crore Allocation, Giving New Hope and Dignity to Poor Families: Shri Shivraj Singh Chouhan",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301541&reg=48&lang=1",
+    "prid": "2301558",
+    "title": "PROVISIONAL ESTIMATES OF INDEX OF CORE INDUSTRIES FOR THE MONTH OF JULY 2026, AND FINAL INDEX FOR THE MONTH OF JUNE 2026 WITH BASE YEAR 2022-23",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301558&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
-    "relevanceScore": 75,
+    "relevanceScore": 95,
     "category": "Economy",
-    "subCategory": "Social Welfare Schemes",
-    "ai_reason": "Significant allocation and approval of housing units under PMAY-G/U constitutes a major policy implementation update.",
-    "upscAngle": "Government schemes for inclusive growth and poverty alleviation under the Ministry of Rural Development/Housing and Urban Affairs.",
-    "potentialTrapFact": "The specific financial allocation of ₹13,427 crore for 11.19 lakh houses, which could be misquoted in terms of per-unit subsidy or total state-specific targets."
+    "subCategory": "Industrial Production",
+    "ai_reason": "The Index of Eight Core Industries (ICI) is a critical high-frequency indicator for the IIP and overall economic health.",
+    "upscAngle": "Core sector performance as a leading indicator for GDP growth and industrial output trends.",
+    "potentialTrapFact": "The base year for the index is 2022-23, which is a recent revision that candidates often confuse with the older 2011-12 base year."
+  },
+  {
+    "prid": "2301667",
+    "title": "CMLRE Unveils Landmark National Report on Deep-Sea and Distant-Water Fishery Resources of the Indian EEZ to Fuel Sustainable Blue Economy",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301667&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 82,
+    "category": "Science & Tech",
+    "subCategory": "Marine Resources/Blue Economy",
+    "ai_reason": "The release of a landmark national report on deep-sea fishery resources in the EEZ provides critical data for policy formulation and resource management.",
+    "upscAngle": "Connects to the 'Blue Economy' and 'Sustainable Development' themes under GS-III (Economy/Environment).",
+    "potentialTrapFact": "The distinction between 'Exclusive Economic Zone (EEZ)' jurisdiction and 'High Seas' governance regarding fishery resource exploitation."
   }
 ]
