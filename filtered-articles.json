@@ -1,30 +1,44 @@
 [
   {
-    "prid": "2301558",
-    "title": "PROVISIONAL ESTIMATES OF INDEX OF CORE INDUSTRIES FOR THE MONTH OF JULY 2026, AND FINAL INDEX FOR THE MONTH OF JUNE 2026 WITH BASE YEAR 2022-23",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301558&reg=48&lang=1",
+    "prid": "2301829",
+    "title": "INDIAN ARMY’S TERRITORIAL ARMY LAUNCHES ‘TERRIER CYBER QUEST 2026’",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301829&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
-    "relevanceScore": 95,
-    "category": "Economy",
-    "subCategory": "Industrial Production",
-    "ai_reason": "The Index of Eight Core Industries (ICI) is a critical high-frequency indicator for the IIP and overall economic health.",
-    "upscAngle": "Core sector performance as a leading indicator for GDP growth and industrial output trends.",
-    "potentialTrapFact": "The base year for the index is 2022-23, which is a recent revision that candidates often confuse with the older 2011-12 base year."
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Defense Technology",
+    "ai_reason": "New cybersecurity initiative by the Territorial Army, likely to feature in MCQs on defense tech.",
+    "upscAngle": "Connects to 'Defense and Security Challenges' in Science & Tech syllabus.",
+    "potentialTrapFact": "The initiative is hosted by NIC, which is a common trap to distract from the core focus."
   },
   {
-    "prid": "2301667",
-    "title": "CMLRE Unveils Landmark National Report on Deep-Sea and Distant-Water Fishery Resources of the Indian EEZ to Fuel Sustainable Blue Economy",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301667&reg=48&lang=1",
+    "prid": "2301883",
+    "title": "India and ADB sign $230 million loan to modernise water supply and sanitation in Chennai",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301883&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
-    "relevanceScore": 82,
-    "category": "Science & Tech",
-    "subCategory": "Marine Resources/Blue Economy",
-    "ai_reason": "The release of a landmark national report on deep-sea fishery resources in the EEZ provides critical data for policy formulation and resource management.",
-    "upscAngle": "Connects to the 'Blue Economy' and 'Sustainable Development' themes under GS-III (Economy/Environment).",
-    "potentialTrapFact": "The distinction between 'Exclusive Economic Zone (EEZ)' jurisdiction and 'High Seas' governance regarding fishery resource exploitation."
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "Bilateral Agreements",
+    "ai_reason": "Signing of a new loan agreement with ADB for infrastructure modernization",
+    "upscAngle": "International Financial Institutions (ADB), Infrastructure Development, and Urban Planning",
+    "potentialTrapFact": "The loan amount ($230 million) is likely to be a distractor in MCQs"
+  },
+  {
+    "prid": "2301875",
+    "title": "DGGI unearths clandestine pan masala and tobacco manufacturing network in Uttar Pradesh; 27 undeclared pouch-packing machines seized, evasion of about ₹185 crore detected",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301875&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Taxation & Revenue",
+    "ai_reason": "Reports a significant tax evasion case with seized machinery and financial impact",
+    "upscAngle": "Tax administration, revenue collection, and enforcement mechanisms",
+    "potentialTrapFact": "The ₹185 crore evasion figure is likely to be used in a 'how much' MCQ"
   }
 ]
