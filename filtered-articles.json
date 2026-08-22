@@ -1,30 +1,30 @@
 [
   {
-    "prid": "2302237",
-    "title": "Government Restricts Manufacture, Sale and Distribution of Fixed Dose Combinations Containing Chlorpheniramine Maleate and Phenylephrine Hydrochloride for Use in Children Below Four Years",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302237&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 85,
-    "category": "Science & Tech",
-    "subCategory": "Health and Pharmaceuticals",
-    "ai_reason": "This is a significant regulatory intervention by the CDSCO/Ministry of Health regarding drug safety standards for pediatric use.",
-    "upscAngle": "Public Health and Regulatory Frameworks for Pharmaceuticals in India.",
-    "potentialTrapFact": "The age threshold (below four years) for the restriction of the specific FDC (Chlorpheniramine Maleate and Phenylephrine Hydrochloride)."
-  },
-  {
-    "prid": "2302239",
-    "title": "Empowered Committee Reviews Proposals to Accelerate Growth of Women-led Rural Enterprises",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302239&reg=48&lang=1",
+    "prid": "2302253",
+    "title": "DELIVERY OF MANGROL – THE THIRD ANTI-SUBMARINE WARFARE SHALLOW WATER CRAFT BUILT BY CSL, KOCHI",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302253&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Economy",
-    "subCategory": "Women's Empowerment",
-    "ai_reason": "Discusses a committee reviewing proposals for women-led rural enterprises, which is policy-relevant.",
-    "upscAngle": "Women's empowerment, rural development, and government initiatives for economic growth.",
-    "potentialTrapFact": "The committee's mandate to accelerate growth of women-led enterprises could be misinterpreted as a new scheme rather than a review."
+    "category": "Science & Tech",
+    "subCategory": "Defence & Strategic Technologies",
+    "ai_reason": "Announcement of a new anti-submarine warfare vessel, which is exam-worthy due to its strategic importance.",
+    "upscAngle": "Defence and Strategic Technologies (S&T) for UPSC Prelims.",
+    "potentialTrapFact": "The vessel is the third in the series, implying two were built earlier—this could be a trap for misdirection in MCQs."
+  },
+  {
+    "prid": "2302262",
+    "title": "NBA releases ₹2.82 crore of ABS funds to 27 State Biodiversity Boards, 3 UT Biodiversity Councils and ICAR-Indian Institute of Horticultural Research, Karnataka",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302262&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Environment",
+    "subCategory": "Biodiversity Conservation",
+    "ai_reason": "Funds allocation to biodiversity boards is a policy-related fact with potential MCQ material",
+    "upscAngle": "Environmental policies and biodiversity funding mechanisms",
+    "potentialTrapFact": "The amount ₹2.82 crore is likely to be a distractor in an MCQ about biodiversity funding"
   }
 ]
