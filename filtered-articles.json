@@ -1,44 +1,30 @@
 [
   {
-    "prid": "2301992",
-    "title": "29 FDI Investments Worth ₹4,895.65 Crore Reported Under Revised Framework",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2301992&reg=48&lang=1",
+    "prid": "2302237",
+    "title": "Government Restricts Manufacture, Sale and Distribution of Fixed Dose Combinations Containing Chlorpheniramine Maleate and Phenylephrine Hydrochloride for Use in Children Below Four Years",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302237&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 85,
+    "category": "Science & Tech",
+    "subCategory": "Health and Pharmaceuticals",
+    "ai_reason": "This is a significant regulatory intervention by the CDSCO/Ministry of Health regarding drug safety standards for pediatric use.",
+    "upscAngle": "Public Health and Regulatory Frameworks for Pharmaceuticals in India.",
+    "potentialTrapFact": "The age threshold (below four years) for the restriction of the specific FDC (Chlorpheniramine Maleate and Phenylephrine Hydrochloride)."
+  },
+  {
+    "prid": "2302239",
+    "title": "Empowered Committee Reviews Proposals to Accelerate Growth of Women-led Rural Enterprises",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302239&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Foreign Direct Investment (FDI)",
-    "ai_reason": "Reports FDI investments under a revised framework, which is policy-relevant and data-driven.",
-    "upscAngle": "Economic policies, FDI regulations, and sector-specific investment trends.",
-    "potentialTrapFact": "The ₹4,895.65 crore figure may be used to test understanding of FDI trends or policy changes."
-  },
-  {
-    "prid": "2302098",
-    "title": "Government Notifies ₹62,500 Cr Mobile Phone Manufacturing Scheme to Boost Global Competitiveness and Deepen Domestic Value Addition",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302098&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 92,
-    "category": "Economy",
-    "subCategory": "Industrial Policy",
-    "ai_reason": "This is a major policy intervention involving a significant financial outlay aimed at structural changes in the manufacturing sector.",
-    "upscAngle": "Government policies and interventions for development in various sectors and issues arising out of their design and implementation.",
-    "potentialTrapFact": "The specific focus on 'Domestic Value Addition' criteria as a prerequisite for incentive eligibility rather than just total production volume."
-  },
-  {
-    "prid": "2302079",
-    "title": "CCI imposes penalty on Rekha Agencies and SS Marketing for indulging in anti-competitive conduct in respect of Himachal Pradesh Tender 2013 for the procurement of tyres",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302079&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "Economy",
-    "subCategory": "Competition Law",
-    "ai_reason": "Involves CCI penalty for anti-competitive conduct, a critical economic policy issue",
-    "upscAngle": "Competition Commission of India (CCI) and anti-competitive practices",
-    "potentialTrapFact": "CCI's authority to impose penalties under the Competition Act, 2002"
+    "subCategory": "Women's Empowerment",
+    "ai_reason": "Discusses a committee reviewing proposals for women-led rural enterprises, which is policy-relevant.",
+    "upscAngle": "Women's empowerment, rural development, and government initiatives for economic growth.",
+    "potentialTrapFact": "The committee's mandate to accelerate growth of women-led enterprises could be misinterpreted as a new scheme rather than a review."
   }
 ]
