@@ -1,30 +1,16 @@
 [
   {
-    "prid": "2302339",
-    "title": "Dr Jitendra Singh announces unanimous adoption of 'Chennai Declaration', reaffirming BRICS commitment to build effective, resilient and future- ready framework in science, technology and innovation",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302339&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "International Affairs",
-    "subCategory": "BRICS",
-    "ai_reason": "Announcement of a new declaration reaffirming BRICS commitment to STI framework",
-    "upscAngle": "International Relations and Bilateral Agreements",
-    "potentialTrapFact": "BRICS nations' commitment to building a future-ready STI framework"
-  },
-  {
-    "prid": "2302351",
-    "title": "National Workshop on 'Mission Zero – Ending Fatalities in Sanitation Work'",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302351&reg=48&lang=1",
+    "prid": "2302428",
+    "title": "Rebuilding Farming Systems: Regenerative Agriculture for a Resilient India",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302428&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Environment",
-    "subCategory": "Environmental Health and Safety",
-    "ai_reason": "Focuses on sanitation worker fatalities, a critical environmental and social issue",
-    "upscAngle": "Governance, Social Justice, and Public Health",
-    "potentialTrapFact": "NIC hosting the workshop implies digital governance, but the core issue is worker safety"
+    "subCategory": "Agriculture",
+    "ai_reason": "Discusses regenerative agriculture, a policy-driven environmental initiative with potential for MCQs on sustainable farming.",
+    "upscAngle": "Sustainable Development, Government Schemes, and Environmental Conservation",
+    "potentialTrapFact": "Regenerative agriculture aims to restore soil health and carbon sequestration, but it may not be directly linked to any new government scheme."
   }
 ]
