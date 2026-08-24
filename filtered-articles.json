@@ -1,16 +1,16 @@
 [
   {
-    "prid": "2302495",
-    "title": "National Skill Development Corporation and Cultus Education Launches Nationwide Cloud and AI Skilling Initiative with Support from Amazon Web Services (AWS)",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302495&reg=48&lang=1",
+    "prid": "2302577",
+    "title": "CBN busts inter-state heroin syndicate in ‘Op Black Hawk’; seizes over 18.6 kg crude heroin",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302577&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Science & Tech",
-    "subCategory": "Digital Infrastructure & AI",
-    "ai_reason": "Announcement of a new skilling initiative with AWS, which introduces exam-worthy tech and policy facts",
-    "upscAngle": "Digital India, Startup & Innovation, and Public-Private Partnerships",
-    "potentialTrapFact": "NIC hosting the site could be a distractor in MCQs about government bodies"
+    "category": "Security & Disaster Management",
+    "subCategory": "Law and Order",
+    "ai_reason": "Highlights a major drug bust operation with seized quantity, indicating law enforcement effectiveness",
+    "upscAngle": "Connects to 'Internal Security' and 'Narcotics Control' themes",
+    "potentialTrapFact": "The seized quantity (18.6 kg) is likely to be used in a 'how much was seized?' MCQ"
   }
 ]
