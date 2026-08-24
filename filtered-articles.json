@@ -1,16 +1,44 @@
 [
   {
-    "prid": "2302577",
-    "title": "CBN busts inter-state heroin syndicate in ‘Op Black Hawk’; seizes over 18.6 kg crude heroin",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302577&reg=48&lang=1",
+    "prid": "2302659",
+    "title": "Vice-President launches India’s first non-GMO high-expansion popcorn maize hybrid seed in Andhra Pradesh",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302659&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Security & Disaster Management",
-    "subCategory": "Law and Order",
-    "ai_reason": "Highlights a major drug bust operation with seized quantity, indicating law enforcement effectiveness",
-    "upscAngle": "Connects to 'Internal Security' and 'Narcotics Control' themes",
-    "potentialTrapFact": "The seized quantity (18.6 kg) is likely to be used in a 'how much was seized?' MCQ"
+    "category": "Science & Tech",
+    "subCategory": "Agricultural Science",
+    "ai_reason": "Introduces a new non-GMO hybrid seed, which is a significant development in agricultural technology.",
+    "upscAngle": "GS-3 (Agriculture) and GS-1 (Science & Technology)",
+    "potentialTrapFact": "The seed is India's first non-GMO high-expansion popcorn maize hybrid, implying it is a breakthrough in genetic modification."
+  },
+  {
+    "prid": "2302610",
+    "title": "PROVISIONAL ESTIMATES OF SERVICE PRODUCER PRICE INDICES (BASE YEAR 2022-23) FOR Q1 OF FY 2026-27 AND FINAL INDICES FOR Q4 OF FY 2025-26",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302610&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 85,
+    "category": "Economy",
+    "subCategory": "Macroeconomic Indicators",
+    "ai_reason": "The introduction of a new base year (2022-23) for Service Producer Price Indices (SPPI) is a significant structural change in national accounting methodology.",
+    "upscAngle": "Changes in methodology for calculating inflation and service sector growth indices.",
+    "potentialTrapFact": "The shift in the base year to 2022-23, which UPSC often tests to check awareness of updated statistical frameworks."
+  },
+  {
+    "prid": "2302615",
+    "title": "India calls for Diversified, Adequate, Predictable and Sustained International Finance for Land Restoration and Drought Resilience at UNCCD CoP17, at Ulaanbaatar, Mongolia",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2302615&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Site is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 85,
+    "category": "Environment",
+    "subCategory": "International Conventions",
+    "ai_reason": "UNCCD CoP17 is a major global environmental summit with significant implications for India's climate and land degradation policy.",
+    "upscAngle": "International environmental governance and India's stance on climate finance and desertification.",
+    "potentialTrapFact": "The distinction between 'Land Restoration' and 'Drought Resilience' as separate pillars of the UNCCD mandate."
   }
 ]
