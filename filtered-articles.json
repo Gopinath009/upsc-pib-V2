@@ -1,16 +1,44 @@
 [
   {
-    "prid": "2304467",
-    "title": "Revised CBG pricing supports producers without materially impacting consumers",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304467&reg=48&lang=1",
+    "prid": "2304526",
+    "title": "CBN seizes 66.80 lakh psychotropic tablets in major inter-state pharmaceutical diversion case under Operation Vajra 2.0; one arrested",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304526&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Law & Order",
+    "subCategory": "Drug Trafficking & Enforcement",
+    "ai_reason": "Reports a major inter-state drug seizure, which is a critical law enforcement case.",
+    "upscAngle": "Connects to 'Challenges to internal security' and 'Drug trafficking' under 'Governance'",
+    "potentialTrapFact": "The operation name 'Vajra 2.0' is likely to be a distractor in MCQs."
+  },
+  {
+    "prid": "2304522",
+    "title": "DRI seizes around 18 Kg Amphetamine and MDMA in two operations as it intensifies crackdown on synthetic drugs; Four persons arrested",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304522&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Law & Order",
+    "subCategory": "Drug Control & Enforcement",
+    "ai_reason": "Reports a significant drug seizure and arrests, which is exam-worthy for current affairs.",
+    "upscAngle": "Connects to drug trafficking, law enforcement, and national security.",
+    "potentialTrapFact": "The type of drugs seized (Amphetamine and MDMA) and the agency involved (DRI)."
+  },
+  {
+    "prid": "2304549",
+    "title": "Pradhan Mantri Fasal Bima Yojana",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304549&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Agriculture",
-    "ai_reason": "Discusses revised CBG pricing, which is a policy change with economic implications.",
-    "upscAngle": "Agricultural marketing and commodity prices (Mains GS3)",
-    "potentialTrapFact": "The article implies consumer impact is 'minimal'—could be twisted to suggest no price hike, but context may differ."
+    "subCategory": "Agricultural Policies",
+    "ai_reason": "Discusses a major government scheme with potential for policy-related MCQs",
+    "upscAngle": "Agricultural insurance schemes and their implementation",
+    "potentialTrapFact": "PMFBY's coverage of crops like cotton, sugarcane, and oilseeds is often misrepresented in MCQs"
   }
 ]
