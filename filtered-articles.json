@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "prid": "2304610",
+    "title": "India–Chile CEPA Negotiations Advance; Commerce Secretary Shri Rajesh Agrawal Meets Chilean Vice-Minister Paula Estévez Weinstein",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304610&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "Economic Relations",
+    "ai_reason": "Discusses progress in India-Chile CEPA negotiations, which is a significant economic diplomacy development.",
+    "upscAngle": "International Economic Relations (India's trade agreements and negotiations)",
+    "potentialTrapFact": "The CEPA negotiations are advanced, but the actual text of the agreement is not yet finalized."
+  },
+  {
+    "prid": "2304613",
+    "title": "Department of Consumer Affairs Notifies Legal Metrology (Indian Standard Time) Rules, 2026",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304613&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Legal Metrology",
+    "ai_reason": "New rules on Indian Standard Time for metrology, likely to have exam-worthy details",
+    "upscAngle": "Legal Metrology under Consumer Protection Laws (Article 300A)",
+    "potentialTrapFact": "The new rules mandate compliance with Indian Standard Time (IST) for metrology, which could be a trap for misinterpreting its implications"
+  },
+  {
+    "prid": "2304612",
+    "title": "Hon’ble Vice President of India to Release “Mission Rangeen Machhli 2031” Strategic Action Plan for Ornamental Fisheries Development",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304612&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Environment",
+    "subCategory": "Fisheries and Aquaculture",
+    "ai_reason": "New strategic plan for ornamental fisheries with a 2031 target, likely to have policy/strategy-related facts",
+    "upscAngle": "Agriculture and related policies, environmental conservation, and sustainable development",
+    "potentialTrapFact": "The plan's 2031 target year could be used to test knowledge of India's long-term policy timelines"
+  }
+]
