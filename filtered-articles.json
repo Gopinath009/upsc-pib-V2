@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "prid": "2304950",
+    "title": "Prime Minister’s meeting with the President of Iran on the sidelines of SCO Summit",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304950&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "India-Iran Relations",
+    "ai_reason": "Discusses a high-level diplomatic meeting with significant geopolitical implications.",
+    "upscAngle": "International Relations and Bilateral Diplomacy",
+    "potentialTrapFact": "The SCO Summit context may be used to test knowledge of regional security frameworks."
+  },
+  {
+    "prid": "2304967",
+    "title": "NPCI International and Uzbekistan’s NIPC Partner to Enable UPI Payments Across Uzbekistan via UZQR",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304967&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "Economic Relations",
+    "ai_reason": "Announcement of a new cross-border payment system integration, which is exam-worthy for international trade and digital payments.",
+    "upscAngle": "International Economic Relations (SYNOPSIS: Economic Relations with Central Asia)",
+    "potentialTrapFact": "UZQR is a new QR-based payment system in Uzbekistan, but it is NOT a new global standard—it’s a regional initiative."
+  },
+  {
+    "prid": "2304949",
+    "title": "QUARTERLY ESTIMATES OF GROSS DOMESTIC PRODUCT FOR THE FIRST QUARTER (APRIL-JUNE) OF 2026-27",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304949&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 85,
+    "category": "Economy",
+    "subCategory": "GDP Estimates",
+    "ai_reason": "Quarterly GDP data is a core economic indicator, highly relevant for Prelims",
+    "upscAngle": "Economic Indicators and their significance in India's development",
+    "potentialTrapFact": "The GDP growth rate for Q1 2026-27 is likely to be a key fact in MCQs"
+  },
+  {
+    "prid": "2304953",
+    "title": "Release of Sub-Sectoral Trial Index of Services Production (ISP) for June 2026 (Base Year 2024–25)",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304953&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Index of Industrial Production (IIP)",
+    "ai_reason": "New sub-sectoral ISP data is a critical economic indicator for Prelims.",
+    "upscAngle": "Economic Indicators and their significance in policy-making.",
+    "potentialTrapFact": "Base year 2024–25 is mentioned—could be a trap to test understanding of base year changes."
+  },
+  {
+    "prid": "2304948",
+    "title": "NATIONAL ACCOUNTS STATISTICS - 2026 PUBLICATION",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2304948&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 85,
+    "category": "Economy",
+    "subCategory": "National Accounts Statistics",
+    "ai_reason": "Annual publication of critical economic data (GDP, IIP, etc.) is always exam-worthy",
+    "upscAngle": "Economic and Social Development (ESD) and Indian Economy",
+    "potentialTrapFact": "The publication is hosted by NIC, which is a common trap to distract from the actual content"
+  }
+]
