@@ -1,16 +1,30 @@
 [
   {
-    "prid": "2305693",
-    "title": "“Recognise Persons with Disabilities by Their Abilities, Not Their Disability”: Dr. Virendra Kumar; Government and Social Institutions Join Hands to Take DISSSA to the Last Mile",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305693&reg=48&lang=1",
+    "prid": "2305735",
+    "title": "Prime Minister participates in the 26th SCO Summit in Bishkek, Kyrgyz Republic",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305735&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Polity",
-    "subCategory": "Social Justice",
-    "ai_reason": "Focuses on disability inclusion policies and initiatives, with potential for MCQs on social justice frameworks",
-    "upscAngle": "Connects to 'Social Justice' and 'Governance' themes in Polity",
-    "potentialTrapFact": "DISSSA (Decentralised Integrated Social Security Administration) is a key scheme for MCQs on social security reforms"
+    "category": "International Affairs",
+    "subCategory": "Multilateral Organizations",
+    "ai_reason": "Discusses PM's participation in a major SCO Summit, which is a high-profile diplomatic event.",
+    "upscAngle": "International Relations and Bilateral/Multilateral Agreements",
+    "potentialTrapFact": "The SCO Summit's focus on regional security cooperation, which could be misinterpreted as a shift in India's foreign policy."
+  },
+  {
+    "prid": "2305733",
+    "title": "Ministry of Civil Aviation launches Hub & Spoke International Flight Operations from Ahmedabad",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305733&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Transport & Infrastructure",
+    "ai_reason": "Announcement of new international flight operations model, which is policy-relevant",
+    "upscAngle": "Economic Infrastructure and Connectivity (Govt. Policies & Interventions)",
+    "potentialTrapFact": "Hub & Spoke model is a new concept in aviation policy, likely to be tested in MCQs"
   }
 ]
