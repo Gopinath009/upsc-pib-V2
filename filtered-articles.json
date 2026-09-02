@@ -1,30 +1,30 @@
 [
   {
-    "prid": "2305735",
-    "title": "Prime Minister participates in the 26th SCO Summit in Bishkek, Kyrgyz Republic",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305735&reg=48&lang=1",
+    "prid": "2305807",
+    "title": "India–Afghanistan Joint Working Group on Trade Holds Virtual Meeting; Reviews Measures to Strengthen Bilateral Trade and Economic Cooperation",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305807&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "International Affairs",
-    "subCategory": "Multilateral Organizations",
-    "ai_reason": "Discusses PM's participation in a major SCO Summit, which is a high-profile diplomatic event.",
-    "upscAngle": "International Relations and Bilateral/Multilateral Agreements",
-    "potentialTrapFact": "The SCO Summit's focus on regional security cooperation, which could be misinterpreted as a shift in India's foreign policy."
+    "subCategory": "Bilateral Relations",
+    "ai_reason": "Discusses a virtual meeting between India and Afghanistan, which is a significant diplomatic event.",
+    "upscAngle": "International Relations and Bilateral Agreements",
+    "potentialTrapFact": "The meeting focused on trade and economic cooperation, which could be a distractor in MCQs about other aspects of India-Afghanistan relations."
   },
   {
-    "prid": "2305733",
-    "title": "Ministry of Civil Aviation launches Hub & Spoke International Flight Operations from Ahmedabad",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305733&reg=48&lang=1",
+    "prid": "2305867",
+    "title": "Retrospective regularization of exempt status for Provident Fund Trusts through Amnesty provisions in EPF Scheme 2026",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2305867&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Transport & Infrastructure",
-    "ai_reason": "Announcement of new international flight operations model, which is policy-relevant",
-    "upscAngle": "Economic Infrastructure and Connectivity (Govt. Policies & Interventions)",
-    "potentialTrapFact": "Hub & Spoke model is a new concept in aviation policy, likely to be tested in MCQs"
+    "subCategory": "Provident Fund (EPF)",
+    "ai_reason": "Introduces amnesty provisions for PF Trusts, a policy change with exam-worthy details.",
+    "upscAngle": "Economic policies and reforms, especially labor and social security.",
+    "potentialTrapFact": "Amnesty provisions may be framed as a 'new tax benefit' in MCQs."
   }
 ]
