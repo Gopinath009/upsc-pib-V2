@@ -1,16 +1,16 @@
 [
   {
-    "prid": "2306876",
-    "title": "Emergency Credit Line Guarantee Scheme (ECLGS) 5.0",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2306876&reg=48&lang=1",
+    "prid": "2306938",
+    "title": "Coal India Output and Dispatch Set to Accelerate as Monsoon Effect Wanes",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2306938&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Financial Schemes",
-    "ai_reason": "Announcement of a new version of an existing scheme with potential policy changes",
-    "upscAngle": "Government schemes and policies (Economy)",
-    "potentialTrapFact": "ECLGS 5.0 may introduce new eligibility criteria or loan guarantees"
+    "subCategory": "Indian Economy",
+    "ai_reason": "Discusses Coal India's output and dispatch, which is a key economic indicator for energy sector.",
+    "upscAngle": "Economic growth, energy sector performance, and government policies on coal production.",
+    "potentialTrapFact": "The article mentions 'monsoon effect wanes'—this could be used to test understanding of weather's impact on coal production."
   }
 ]
