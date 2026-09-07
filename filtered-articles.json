@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "prid": "2307289",
+    "title": "APNIC 62 Hosted by MeitY’s NIXI Brings Global Internet Community Together in Mumbai",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307289&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Digital Infrastructure",
+    "ai_reason": "Announcement of APNIC 62, a major global internet governance event, with MeitY/NIXI hosting",
+    "upscAngle": "Connects to 'Digital Infrastructure' under Science & Tech, and 'International Relations' under IR",
+    "potentialTrapFact": "APNIC 62 is hosted by NIXI, which is part of MeitY — a fact that could be misused in an MCQ to test knowledge of India's digital governance bodies"
+  },
+  {
+    "prid": "2307388",
+    "title": "5th Swachh Vayu Sarvekshan Awards conferred on Best Performing Cities and Wards on Swachh Vayu Diwas 2026; Compendium of Best Management Practices under NCAP released",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307388&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Environment",
+    "subCategory": "Environmental Policies and Initiatives",
+    "ai_reason": "Announcement of awards and release of best practices under NCAP, which is exam-worthy",
+    "upscAngle": "National Clean Air Programme (NCAP) and environmental governance",
+    "potentialTrapFact": "The 5th Swachh Vayu Sarvekshan Awards are conferred on cities and wards, but the exact criteria for selection are not mentioned in the PIB release."
+  },
+  {
+    "prid": "2307380",
+    "title": "Luxembourg Minister of Economy, SME, Energy & Tourism Mr Lex Delles calls on Union Minister Dr Jitendra Singh, proposes identifying concrete areas of collaboration, primarily in the Space sector",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307380&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "Space Collaboration",
+    "ai_reason": "Discusses potential space sector collaboration between India and Luxembourg, which is exam-worthy.",
+    "upscAngle": "International Relations and Bilateral Agreements",
+    "potentialTrapFact": "Luxembourg is known for its space industry, but the actual collaboration details are not specified."
+  }
+]
