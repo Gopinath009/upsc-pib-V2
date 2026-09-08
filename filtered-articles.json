@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "prid": "2307791",
+    "title": "All India Kharif Area Coverage Stands at 1086.31 Lakh Hectares as on 4 September 2026",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307791&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Agriculture",
+    "ai_reason": "Reports a critical agricultural statistic (kharif area coverage) with potential policy implications.",
+    "upscAngle": "Agricultural policies, food security, and government data reporting mechanisms.",
+    "potentialTrapFact": "The exact figure (1086.31 lakh hectares) may be used to test numerical comprehension."
+  },
+  {
+    "prid": "2307725",
+    "title": "Round 1 of Scheme for Promotion of Surface Coal/Lignite Gasification Projects Concludes with Overwhelming Response Receiving Seven Applications from Leading Industries and PSUs",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307725&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Energy/Infrastructure",
+    "ai_reason": "Announcement of a scheme with applications received, indicating policy implementation and industry engagement.",
+    "upscAngle": "Economic policies, infrastructure development, and government schemes.",
+    "potentialTrapFact": "The scheme's focus on surface coal/lignite gasification may be misinterpreted as a shift in energy policy priorities."
+  },
+  {
+    "prid": "2307775",
+    "title": "PM-SETU Strengthens Industry-Led ITI Transformation; 5th National Steering Committee Approves SIPs Worth ₹735.70 Crore",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307775&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Industrial Policy",
+    "ai_reason": "Announcement of new SIPs under PM-SETU with financial figures, indicating policy implementation",
+    "upscAngle": "Connects to 'Economic Development' and 'Industrial Policy' themes",
+    "potentialTrapFact": "The ₹735.70 crore SIPs approval could be misinterpreted as a new budget allocation"
+  }
+]
