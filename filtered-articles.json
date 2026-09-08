@@ -1,44 +1,44 @@
 [
   {
-    "prid": "2307871",
-    "title": "Citizens’ Money Saved before It Is Lost: Financial Fraud Risk Indicator (FRI) Prevents Suspected Cyber Fraud transactions of over ₹5,000 Crore",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307871&reg=48&lang=1",
+    "prid": "2307946",
+    "title": "Fresh impetus to India-Morocco defence cooperation: Inaugural Joint Defence Committee meeting held in New Delhi",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307946&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Science & Tech",
-    "subCategory": "Cybersecurity & Digital Payments",
-    "ai_reason": "Reports a new cybersecurity tool (FRI) with quantifiable impact, which is exam-worthy",
-    "upscAngle": "Connects to cybersecurity, digital transactions, and financial fraud prevention",
-    "potentialTrapFact": "The ₹5,000 crore figure is likely to be used in a 'how much money was saved' MCQ"
+    "category": "International Affairs",
+    "subCategory": "Defence Cooperation",
+    "ai_reason": "First-of-its-kind Joint Defence Committee meeting indicates strengthening of India-Morocco defence ties",
+    "upscAngle": "Evolution of India's foreign policy and defence cooperation",
+    "potentialTrapFact": "The inaugural Joint Defence Committee meeting was held in New Delhi"
   },
   {
-    "prid": "2307890",
-    "title": "AIR DEFENCE EXERCISE WITH JASDF: EX VEER GUARDIAN-2026",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307890&reg=48&lang=1",
+    "prid": "2307968",
+    "title": "India highlights major expansion of medical, nursing and allied healthcare workforce; reaffirms commitment to equitable access to specialized care for rural, tribal and underserved populations at WHO RC79",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307968&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Science & Tech",
-    "subCategory": "Defence & Security",
-    "ai_reason": "Announcement of a new bilateral air defense exercise with Japan, significant for defense preparedness.",
-    "upscAngle": "International Relations (India-Japan defense cooperation) and Defense Technology.",
-    "potentialTrapFact": "The exercise name 'Ex Veer Guardian-2026' is likely to be tested as a factual detail."
+    "category": "International Affairs",
+    "subCategory": "Healthcare Policy",
+    "ai_reason": "Discusses India's commitment to expanding medical workforce and equitable healthcare access, which is exam-worthy.",
+    "upscAngle": "International Relations (Healthcare cooperation, WHO frameworks, global health initiatives)",
+    "potentialTrapFact": "The mention of WHO RC79 could be a trap if misinterpreted as a new WHO resolution (it's a session, not a resolution)."
   },
   {
-    "prid": "2307889",
-    "title": "Bi-layered single-piece dental implant reduces the need for surgical interventions",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307889&reg=48&lang=1",
+    "prid": "2307973",
+    "title": "Appointment of Judges and Additional Judges in Chhattisgarh High Court and Gauhati High Court",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307973&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Science & Tech",
-    "subCategory": "Biotechnology/Medical Technology",
-    "ai_reason": "Introduces a new dental implant technology with potential for medical advancements",
-    "upscAngle": "Science and Technology (Medical Science)",
-    "potentialTrapFact": "The bi-layered implant reduces surgical interventions, which could be tested in MCQs on medical innovations"
+    "category": "Polity",
+    "subCategory": "Judiciary",
+    "ai_reason": "Announcement of new judicial appointments, which is a critical and exam-worthy development",
+    "upscAngle": "Judicial appointments, constitutional validity, and judicial independence",
+    "potentialTrapFact": "The article mentions NIC hosting the site, which is irrelevant to the core fact"
   }
 ]
