@@ -1,44 +1,30 @@
 [
   {
-    "prid": "2307946",
-    "title": "Fresh impetus to India-Morocco defence cooperation: Inaugural Joint Defence Committee meeting held in New Delhi",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307946&reg=48&lang=1",
+    "prid": "2308036",
+    "title": "Ministry of Earth Sciences and NIOT Host Industry Outreach Workshop on Deep Sea Mining to Secure India's Critical Mineral Future",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2308036&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "International Affairs",
-    "subCategory": "Defence Cooperation",
-    "ai_reason": "First-of-its-kind Joint Defence Committee meeting indicates strengthening of India-Morocco defence ties",
-    "upscAngle": "Evolution of India's foreign policy and defence cooperation",
-    "potentialTrapFact": "The inaugural Joint Defence Committee meeting was held in New Delhi"
+    "category": "Science & Tech",
+    "subCategory": "Deep Sea Mining",
+    "ai_reason": "Discusses deep sea mining, a critical emerging technology with policy implications",
+    "upscAngle": "Geography (Oceanography) and Science & Technology (Space & Technology)",
+    "potentialTrapFact": "Deep sea mining is a new frontier for India, but it raises environmental and legal concerns"
   },
   {
-    "prid": "2307968",
-    "title": "India highlights major expansion of medical, nursing and allied healthcare workforce; reaffirms commitment to equitable access to specialized care for rural, tribal and underserved populations at WHO RC79",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307968&reg=48&lang=1",
+    "prid": "2308097",
+    "title": "DAHD Strengthens Surveillance, Vaccination and Disease-Control Measures to Contain Lumpy Skin Disease",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2308097&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "International Affairs",
-    "subCategory": "Healthcare Policy",
-    "ai_reason": "Discusses India's commitment to expanding medical workforce and equitable healthcare access, which is exam-worthy.",
-    "upscAngle": "International Relations (Healthcare cooperation, WHO frameworks, global health initiatives)",
-    "potentialTrapFact": "The mention of WHO RC79 could be a trap if misinterpreted as a new WHO resolution (it's a session, not a resolution)."
-  },
-  {
-    "prid": "2307973",
-    "title": "Appointment of Judges and Additional Judges in Chhattisgarh High Court and Gauhati High Court",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2307973&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "Polity",
-    "subCategory": "Judiciary",
-    "ai_reason": "Announcement of new judicial appointments, which is a critical and exam-worthy development",
-    "upscAngle": "Judicial appointments, constitutional validity, and judicial independence",
-    "potentialTrapFact": "The article mentions NIC hosting the site, which is irrelevant to the core fact"
+    "category": "Environment",
+    "subCategory": "Animal Husbandry and Veterinary Science",
+    "ai_reason": "Announcement of strengthened measures for Lumpy Skin Disease control, which is exam-worthy due to its impact on livestock and veterinary policies.",
+    "upscAngle": "Animal Husbandry and Dairying (GS-1), Government Schemes (GS-2), and Public Health (GS-2).",
+    "potentialTrapFact": "The DAHD's role in surveillance and vaccination is likely to be tested in MCQs about livestock disease management policies."
   }
 ]
