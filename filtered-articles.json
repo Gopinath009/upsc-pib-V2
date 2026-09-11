@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "prid": "2309064",
+    "title": "Facts on Auction of Tara (Revised) Coal Block",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309064&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Coal Sector",
+    "ai_reason": "Discusses auction of a coal block, which is a significant economic policy matter",
+    "upscAngle": "Economic policies, coal sector reforms, and auction mechanisms",
+    "potentialTrapFact": "The name of the coal block (Tara) may be used to test knowledge of specific coal blocks"
+  },
+  {
+    "prid": "2309049",
+    "title": "Commerce and Industry Minister Shri Piyush Goyal Calls for Deeper, Resilient and More Balanced Intra-BRICS Trade",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309049&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "BRICS Trade Relations",
+    "ai_reason": "Discusses intra-BRICS trade dynamics, which is a critical current affairs topic.",
+    "upscAngle": "International Economic Relations (BRICS, WTO, trade agreements)",
+    "potentialTrapFact": "The minister's call for 'deeper, resilient, and balanced' trade may be used to test understanding of BRICS trade policies."
+  },
+  {
+    "prid": "2309109",
+    "title": "India Administers 80 Lakh HPV Vaccine Doses, Marking Major Milestone in Cervical Cancer Prevention",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309109&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Healthcare & Public Health",
+    "ai_reason": "Reports a major milestone in public health (HPV vaccination), which is exam-worthy",
+    "upscAngle": "Public Health and Healthcare Infrastructure (Health & Family Welfare)",
+    "potentialTrapFact": "The exact number of doses administered (80 lakh) is likely to be a distractor in MCQs"
+  }
+]
