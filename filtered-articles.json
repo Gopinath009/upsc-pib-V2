@@ -1,30 +1,30 @@
 [
   {
-    "prid": "2309407",
-    "title": "Prime Minister meets with the Prime Minister of the Socialist Republic of Vietnam on the sidelines of the BRICS Summit in New Delhi",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309407&reg=48&lang=1",
+    "prid": "2309468",
+    "title": "English Translation of Opening Remarks by the Prime Minister during the 18th BRICS Summit Session: Inclusive Global Governance and Strengthening",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309468&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "International Relations",
+    "category": "International Affairs",
     "subCategory": "BRICS Summit",
-    "ai_reason": "Discusses a high-level diplomatic meeting with significant geopolitical implications",
-    "upscAngle": "International Organizations and Agreements (BRICS dynamics)",
-    "potentialTrapFact": "The meeting occurred during the BRICS Summit, but the PIB article lacks specific policy outcomes or agreements"
+    "ai_reason": "Discusses global governance and BRICS priorities, which are exam-worthy",
+    "upscAngle": "International Relations and Bilateral/Multilateral Agreements",
+    "potentialTrapFact": "BRICS is a grouping of emerging economies, but it is not a formal UN body"
   },
   {
-    "prid": "2309386",
-    "title": "OPU-IVF Calf Born in Badri Cattle: A Major Milestone for Conservation and Genetic Improvement of Uttarakhand’s Indigenous Breed",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309386&reg=48&lang=1",
+    "prid": "2309474",
+    "title": "Steel Slag Roads Can Cut Construction Cost by 40%, Deliver Four Times Higher Strength: Dr Jitendra Singh",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309474&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Science & Tech",
-    "subCategory": "Biotechnology/Agriculture",
-    "ai_reason": "Reports a significant milestone in cattle conservation and genetic improvement, with potential for MCQs on biotech applications in livestock.",
-    "upscAngle": "Syllabus: Science & Technology (Biotechnology, Animal Husbandry)",
-    "potentialTrapFact": "The OPU-IVF technique is a major breakthrough in cattle conservation, but it may be paired with a distractor about human IVF in MCQs."
+    "subCategory": "Infrastructure & Materials",
+    "ai_reason": "Presents a novel application of steel slag in road construction with quantifiable benefits.",
+    "upscAngle": "Infrastructure development and sustainable construction materials.",
+    "potentialTrapFact": "The claim that steel slag roads deliver 'four times higher strength' may be exaggerated in an MCQ."
   }
 ]
