@@ -1,44 +1,44 @@
 [
   {
-    "prid": "2309747",
-    "title": "Prime Minister meets with the President of the Republic of Kazakhstan on the sidelines of the BRICS Summit in New Delhi",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309747&reg=48&lang=1",
+    "prid": "2309806",
+    "title": "Prime Minister meets the Chairperson of the African Union and President of Republic of Burundi on the sidelines of the BRICS Summit in New Delhi",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309806&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Relations",
+    "subCategory": "BRICS and Global Diplomacy",
+    "ai_reason": "Highlights a significant diplomatic engagement between India and Africa, relevant for IR themes",
+    "upscAngle": "India's role in global diplomacy, BRICS dynamics, and Africa-India relations",
+    "potentialTrapFact": "The meeting's focus on BRICS Summit outcomes may be overshadowed by other diplomatic engagements"
+  },
+  {
+    "prid": "2309800",
+    "title": "LOKAYAN 2026 – INDIAN NAVAL SHIP SUDARSHINI SETS SAIL FROM LIVORNO, ITALY",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309800&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "International Affairs",
-    "subCategory": "BRICS Summit",
-    "ai_reason": "Discusses a high-level diplomatic meeting with significant geopolitical implications",
-    "upscAngle": "International Relations and Bilateral Diplomacy",
-    "potentialTrapFact": "The BRICS Summit is a platform for discussing global economic and geopolitical issues, but the meeting itself is unlikely to introduce new policy changes."
+    "subCategory": "Defense & Strategic Partnerships",
+    "ai_reason": "Announcement of a new naval mission (Sudarsini) with Italy, significant for defense diplomacy.",
+    "upscAngle": "India's defense diplomacy, naval cooperation, and strategic partnerships.",
+    "potentialTrapFact": "The Sudarsini mission is part of LOKAYAN 2026, which may be confused with a new scheme rather than a defense mission."
   },
   {
-    "prid": "2309663",
-    "title": "Indian Railways Expands Passenger Connectivity and Freight Capacity in August 2026; Freight Loading Grows by 5.4% Over August 2025",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309663&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "Economy",
-    "subCategory": "Indian Railways",
-    "ai_reason": "Reports a significant increase in freight loading, which is exam-worthy economic data",
-    "upscAngle": "Economic Development (GDP, Infrastructure, Transport)",
-    "potentialTrapFact": "The 5.4% growth rate is likely to be used in a 'pick the correct %' MCQ"
-  },
-  {
-    "prid": "2309719",
-    "title": "India world's largest Vaccine producer and global supplier by volume: Union Minister Dr Jitendra Singh",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309719&reg=48&lang=1",
+    "prid": "2309809",
+    "title": "DAHD Reviews Lumpy Skin Disease Situation in NCT Delhi; Emphasises Coordinated Vaccination and Disease-Control Measures",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2309809&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Science & Tech",
-    "subCategory": "Healthcare & Vaccine Production",
-    "ai_reason": "Claims a new global record for India in vaccine production, which is exam-worthy economic/health data.",
-    "upscAngle": "Economic Development (Healthcare Infrastructure, Manufacturing Growth)",
-    "potentialTrapFact": "The claim is about 'volume' of vaccine production, not necessarily 'quality' or 'global market share' by value."
+    "subCategory": "Agriculture/Animal Husbandry",
+    "ai_reason": "Discusses a specific disease situation and government measures, which is exam-worthy",
+    "upscAngle": "Animal Husbandry and Dairying (Disease control, vaccination strategies)",
+    "potentialTrapFact": "The DAHD is the Department of Animal Husbandry and Dairying, a key UPSC topic"
   }
 ]
