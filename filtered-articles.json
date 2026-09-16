@@ -1,16 +1,58 @@
 [
   {
-    "prid": "2310697",
-    "title": "CGST Delhi South Commissionerate busts firm for fraudulent availment of ITC of over Rs. 15.78 crore; arrests partner of firm",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2310697&reg=48&lang=1",
+    "prid": "2310726",
+    "title": "PM to inaugurate SEMICON India 2026 on 17 September in New Delhi",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2310726&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Semiconductor Industry",
+    "ai_reason": "Announcement of SEMICON India 2026, a major event for semiconductor policy and investment.",
+    "upscAngle": "Connects to 'Make in India' and semiconductor manufacturing policy (Economy).",
+    "potentialTrapFact": "The event is hosted by NIC, which is a common trap to distract from the actual focus."
+  },
+  {
+    "prid": "2310798",
+    "title": "Government Eases RCMC Requirement for Export Consignments up to ₹3 Lakh",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2310798&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Indirect Taxes",
-    "ai_reason": "Reports a major GST fraud case with financial impact, which is exam-worthy",
-    "upscAngle": "GST mechanism, tax evasion, and enforcement mechanisms",
-    "potentialTrapFact": "The case involved fraudulent ITC (Input Tax Credit) availment, which could be a distractor in MCQs about GST compliance"
+    "subCategory": "Trade Policy",
+    "ai_reason": "Announcement of a policy change affecting export consignments under RCMC",
+    "upscAngle": "Economic Reforms and Trade Policy (GS3)",
+    "potentialTrapFact": "The ₹3 lakh limit is likely to be a common MCQ option with a distractor like '₹5 lakh'"
+  },
+  {
+    "prid": "2310737",
+    "title": "Union Minister of State Shri Kirti Vardhan Singh launches India’s Net Zero Portal and NAPCC Dashboard on World Ozone Day 2026",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2310737&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Environment",
+    "subCategory": "Climate Change and Net Zero",
+    "ai_reason": "Launches a new portal and dashboard related to climate action, which is exam-worthy",
+    "upscAngle": "Environmental policies, climate change initiatives, and digital governance",
+    "potentialTrapFact": "The portal is hosted by NIC, but the key fact is the launch of India’s Net Zero Portal and NAPCC Dashboard"
+  },
+  {
+    "prid": "2310709",
+    "title": "Ministry of Steel Launches Special Campaign 6.0 with Focus on effective collection, segregation and disposal of e-waste.",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2310709&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Environment",
+    "subCategory": "Waste Management",
+    "ai_reason": "Announcement of a new campaign on e-waste management, which introduces policy changes and targets.",
+    "upscAngle": "Environmental Conservation (e-waste management policies and initiatives)",
+    "potentialTrapFact": "The campaign's focus on 'effective collection, segregation, and disposal' could be misinterpreted as a new legal mandate if not clearly stated."
   }
 ]
