@@ -1,44 +1,30 @@
 [
   {
-    "prid": "2311593",
-    "title": "Third BIMSTEC Conference on Traditional Medicine Concludes in Goa",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311593&reg=48&lang=1",
+    "prid": "2311726",
+    "title": "Prime Minister Shri Narendra Modi Inaugurates SEMICON India 2026; Unveils India’s Ambitious Roadmap for Transition to Semicon 2.0, with Expanded Support for Design, Manufacturing, Packaging, R&D and Talent Development",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311726&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "International Affairs",
-    "subCategory": "Regional Organizations",
-    "ai_reason": "Discusses BIMSTEC's focus on traditional medicine, a policy-relevant topic with potential for MCQs",
-    "upscAngle": "International Relations: Regional groupings and their initiatives",
-    "potentialTrapFact": "BIMSTEC's emphasis on traditional medicine could be paired with a distractor about its military cooperation"
-  },
-  {
-    "prid": "2311623",
-    "title": "43rd Indian Coast Guard Commanders’ Conference: Raksha Rajya Mantri calls upon ICG to remain prepared for emerging maritime challenges by keeping pace with rapid technological advancements",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311623&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "Defence & Security",
-    "subCategory": "Indian Coast Guard",
-    "ai_reason": "Discusses emerging maritime challenges and technological advancements, which are exam-worthy",
-    "upscAngle": "Maritime security, role of ICG, and technological preparedness in defense",
-    "potentialTrapFact": "ICG's role in maritime security is emphasized, but the exact technological advancements are vague"
-  },
-  {
-    "prid": "2311630",
-    "title": "Semicon 2.0 to deepen India’s semiconductor ecosystem with focus on design, equipment, fabs, advanced packaging, R&D and talent",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311630&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
+    "relevanceScore": 85,
     "category": "Science & Tech",
     "subCategory": "Semiconductor Industry",
-    "ai_reason": "Announcement of Semicon 2.0 initiative with focus on design, equipment, fabs, advanced packaging, R&D, and talent",
-    "upscAngle": "Connects to India's semiconductor policy, Make in India, and economic self-reliance",
-    "potentialTrapFact": "Semicon 2.0 focuses on design, equipment, fabs, advanced packaging, R&D, and talent"
+    "ai_reason": "Announces SEMICON India 2026, a new initiative with clear policy goals and expanded support for semiconductor ecosystem.",
+    "upscAngle": "Connects to 'Make in India' and 'Atmanirbhar Bharat' themes in Science & Tech.",
+    "potentialTrapFact": "The exact year '2026' is likely to be a distractor in MCQs about timeline expectations."
+  },
+  {
+    "prid": "2311690",
+    "title": "CCI approves acquisition of certain equity share capital of Great White Global Pvt Ltd by ISAF III Onshore Fund, India Special Assets Fund III, Special Situation India Fund, others and related transactions",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311690&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Foreign Investment and FDI",
+    "ai_reason": "Announcement of FDI approval in a specific sector (private equity) with fund details",
+    "upscAngle": "Economic policies, FDI regulations, and private equity investment mechanisms",
+    "potentialTrapFact": "The names of the funds (ISAF III, Special Situation India Fund) are likely to be tested as examples of FDI approvals"
   }
 ]
