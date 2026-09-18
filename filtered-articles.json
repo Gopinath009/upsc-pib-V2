@@ -1,30 +1,30 @@
 [
   {
-    "prid": "2312215",
-    "title": "HAL hands over 2 LCA FOC Twin Seater Trainers & 3 HTT 40 Basic Trainers to IAF and 4 Dhruv NG helicopters to PHL in the presence of Raksha Mantri & Civil Aviation Minister",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2312215&reg=48&lang=1",
+    "prid": "2312288",
+    "title": "SEMICON India 2026 Day 2 Highlights India’s Semiconductor Journey from Ambition to Execution at Scale",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2312288&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
-    "relevanceScore": 85,
-    "category": "Science & Tech",
-    "subCategory": "Defense & Aerospace",
-    "ai_reason": "New delivery of advanced aircraft/helicopters to IAF and PHL, critical for defense preparedness",
-    "upscAngle": "Defense sector reforms, indigenous defense production, and aerospace capabilities",
-    "potentialTrapFact": "The LCA FOC Twin Seater Trainers are part of which phase of the LCA program?"
-  },
-  {
-    "prid": "2312207",
-    "title": "Precision Manufacturing Ecosystem Emerging as Key Enabler for India’s Semiconductor Industry",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2312207&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 85,
+    "relevanceScore": 75,
     "category": "Science & Tech",
     "subCategory": "Semiconductor Industry",
-    "ai_reason": "Discusses emerging trends and enablers in India's semiconductor industry",
-    "upscAngle": "UPSC theme: Emerging technologies and their impact on Indian economy",
-    "potentialTrapFact": "Precision Manufacturing Ecosystem is emerging as a key enabler for India’s Semiconductor Industry"
+    "ai_reason": "Highlights India's semiconductor journey, which is a critical emerging sector for UPSC.",
+    "upscAngle": "Economic Development, Semiconductor Manufacturing, and Government Initiatives (e.g., SEMICON India).",
+    "potentialTrapFact": "The claim that India is 'executing at scale'—could be overstated; verify with official reports."
+  },
+  {
+    "prid": "2312234",
+    "title": "India’s Semiconductor Ecosystem Attracting Strong Global Participation and Investment Interest: Shri Ashwini Vaishnaw",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2312234&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Semiconductor Industry",
+    "ai_reason": "Discusses India's semiconductor ecosystem and global investment interest, which is a significant policy development.",
+    "upscAngle": "Connects to India's semiconductor policy, Make in India, and global semiconductor supply chains.",
+    "potentialTrapFact": "India's semiconductor ecosystem is attracting strong global participation and investment interest."
   }
 ]
