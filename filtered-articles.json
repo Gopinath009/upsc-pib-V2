@@ -1,44 +1,30 @@
 [
   {
-    "prid": "2311874",
-    "title": "25th Meeting of SCO Ministers Responsible for Economic and Foreign Trade Activities Held in Tajikistan",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311874&reg=48&lang=1",
+    "prid": "2311989",
+    "title": "TRAI Strengthens Framework for Curbing Unsolicited Commercial Communications through Technology-Driven Enforcement and Enhanced Consumer Protection",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311989&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "International Affairs",
-    "subCategory": "Regional Organizations",
-    "ai_reason": "Discusses SCO meeting, which is a critical regional organization for India",
-    "upscAngle": "India's role in regional organizations and SCO's significance",
-    "potentialTrapFact": "SCO's focus on economic and trade activities, which may be misinterpreted as India's trade policy"
+    "category": "Science & Tech",
+    "subCategory": "Regulatory Bodies",
+    "ai_reason": "TRAI's new framework for unsolicited commercial communications is a policy change with exam-worthy details.",
+    "upscAngle": "Regulatory mechanisms and consumer protection in digital communications.",
+    "potentialTrapFact": "TRAI's new framework includes technology-driven enforcement, which could be misinterpreted as a new law."
   },
   {
-    "prid": "2311826",
-    "title": "Indian Railways Approves Doubling of Chouk-Karjat Railway Section in Maharashtra at a Cost of ₹497 Crore",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311826&reg=48&lang=1",
+    "prid": "2311960",
+    "title": "Government Relaxes Sugar Stockholding Limit for Bulk Consumers from 15 to 30 Days, Additional stock to be sourced exclusively from imported sugar under Advance Authorization Scheme (AAS) and Tariff Rate Quota (TRQ)",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311960&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Economy",
-    "subCategory": "Infrastructure Development",
-    "ai_reason": "Announcement of a new railway project with budgetary details, relevant for economy and infrastructure.",
-    "upscAngle": "Connects to 'Economic Development' and 'Infrastructure' themes in UPSC syllabus.",
-    "potentialTrapFact": "The exact cost of ₹497 crore might be used to test numerical precision in MCQs."
-  },
-  {
-    "prid": "2311836",
-    "title": "NHRC, India takes suo motu cognizance of the reported death of a four-year-old girl after falling into an uncovered manhole near her house in Palwal, Haryana",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2311836&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "Polity",
-    "subCategory": "Human Rights",
-    "ai_reason": "NHRC suo motu action highlights human rights violations and governance gaps",
-    "upscAngle": "Constitutional bodies, Right to Life, and Public Administration",
-    "potentialTrapFact": "NHRC suo motu cognizance implies the government's failure to address manhole safety"
+    "subCategory": "Trade Policy",
+    "ai_reason": "Introduces a new policy change in sugar stockholding limits with specific sourcing conditions",
+    "upscAngle": "Connects to India's trade policy, import regulations, and economic reforms",
+    "potentialTrapFact": "The relaxation applies only to imported sugar under AAS and TRQ, not domestic sugar"
   }
 ]
