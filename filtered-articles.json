@@ -1,16 +1,16 @@
 [
   {
-    "prid": "2312436",
-    "title": "Ministry of Ayush Advances Artificial Intelligence for Ayurveda and Traditional Medicine",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2312436&reg=48&lang=1",
+    "prid": "2312509",
+    "title": "INS TRISHUL MAKES PORT CALL AT ALEXANDRIA, EGYPT",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2312509&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Science & Tech",
-    "subCategory": "AI in Healthcare",
-    "ai_reason": "Announcement of AI application in Ayurveda/traditional medicine is a new policy initiative.",
-    "upscAngle": "S&T (AI in healthcare, traditional medicine, digital governance)",
-    "potentialTrapFact": "NIC hosting the site is irrelevant; focus on AI's role in Ayurveda."
+    "category": "International Affairs",
+    "subCategory": "India-Egypt Relations",
+    "ai_reason": "Announcement of a naval visit, which could be relevant for defense diplomacy and regional security.",
+    "upscAngle": "India's foreign policy, maritime security, and strategic partnerships.",
+    "potentialTrapFact": "The exact date of the visit may be used to test knowledge of India-Egypt naval cooperation."
   }
 ]
