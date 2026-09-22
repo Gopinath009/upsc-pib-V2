@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "prid": "2313358",
+    "title": "TRAI Assesses Mobile Network Quality on Gandhidham to Santhalpur National Highway (NH-27) in Gujarat LSA",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313358&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Telecommunications",
+    "ai_reason": "Assessment of mobile network quality on a specific highway is a technical evaluation with potential policy implications.",
+    "upscAngle": "Connects to infrastructure development, digital governance, and regulatory oversight under TRAI.",
+    "potentialTrapFact": "TRAI's assessment of network quality on NH-27 could be used to test knowledge of TRAI's role in telecom regulation."
+  },
+  {
+    "prid": "2313349",
+    "title": "TRAI releases Telecom Consumer Protection (Thirteenth Amendment) Regulations, 2026",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313349&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Polity",
+    "subCategory": "Regulatory Bodies",
+    "ai_reason": "Amendment to telecom regulations introduces new consumer protections, likely exam-worthy",
+    "upscAngle": "Regulatory frameworks and TRAI's role in telecom policy",
+    "potentialTrapFact": "The Thirteenth Amendment to Telecom Consumer Protection Regulations, 2026, is likely to be a direct question on TRAI's regulatory powers"
+  },
+  {
+    "prid": "2313324",
+    "title": "SEMICON India 2026: From Silicon to Systems, India’s Semiconductor Journey on Display",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313324&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Science & Tech",
+    "subCategory": "Semiconductor Industry",
+    "ai_reason": "Announcement of SEMICON India 2026, a major event for India's semiconductor sector.",
+    "upscAngle": "Connects to India's semiconductor mission, Make in India, and economic growth.",
+    "potentialTrapFact": "The event's focus on 'Silicon to Systems' may be a distractor in MCQs."
+  }
+]
