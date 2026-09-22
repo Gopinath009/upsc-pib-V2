@@ -1,44 +1,44 @@
 [
   {
-    "prid": "2313358",
-    "title": "TRAI Assesses Mobile Network Quality on Gandhidham to Santhalpur National Highway (NH-27) in Gujarat LSA",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313358&reg=48&lang=1",
+    "prid": "2313413",
+    "title": "IAF'S JOINT AIR DEFENCE EXERCISE WITH JAPAN ‘EXERCISE VEER GUARDIAN 2026' CONCLUDES",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313413&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "India-Japan Defense Relations",
+    "ai_reason": "Announcement of a new joint air exercise, significant for defense diplomacy",
+    "upscAngle": "India's defense diplomacy and strategic partnerships",
+    "potentialTrapFact": "The exercise name 'Veer Guardian 2026' is likely to be tested as a factual detail"
+  },
+  {
+    "prid": "2313504",
+    "title": "9th Molecular Virology Meeting brings together India’s virology community to advance research, translation and preparedness",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313504&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "Science & Tech",
-    "subCategory": "Telecommunications",
-    "ai_reason": "Assessment of mobile network quality on a specific highway is a technical evaluation with potential policy implications.",
-    "upscAngle": "Connects to infrastructure development, digital governance, and regulatory oversight under TRAI.",
-    "potentialTrapFact": "TRAI's assessment of network quality on NH-27 could be used to test knowledge of TRAI's role in telecom regulation."
+    "subCategory": "Biotechnology",
+    "ai_reason": "Announcement of a high-level virology meeting with potential new research initiatives",
+    "upscAngle": "Biotechnology and its applications in healthcare and public health",
+    "potentialTrapFact": "The meeting is hosted by NIC, which is a key government IT infrastructure provider"
   },
   {
-    "prid": "2313349",
-    "title": "TRAI releases Telecom Consumer Protection (Thirteenth Amendment) Regulations, 2026",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313349&reg=48&lang=1",
+    "prid": "2313468",
+    "title": "European Parliament delegation calls on Union Minister Dr Jitendra Singh Discussions focus on Effective Implementation of India-EU FTA, Deeper Cooperation in Science, Technology and Emerging Technologies",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313468&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
-    "category": "Polity",
-    "subCategory": "Regulatory Bodies",
-    "ai_reason": "Amendment to telecom regulations introduces new consumer protections, likely exam-worthy",
-    "upscAngle": "Regulatory frameworks and TRAI's role in telecom policy",
-    "potentialTrapFact": "The Thirteenth Amendment to Telecom Consumer Protection Regulations, 2026, is likely to be a direct question on TRAI's regulatory powers"
-  },
-  {
-    "prid": "2313324",
-    "title": "SEMICON India 2026: From Silicon to Systems, India’s Semiconductor Journey on Display",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2313324&reg=48&lang=1",
-    "date": "No Date Found",
-    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
-    "isRelevant": true,
-    "relevanceScore": 75,
-    "category": "Science & Tech",
-    "subCategory": "Semiconductor Industry",
-    "ai_reason": "Announcement of SEMICON India 2026, a major event for India's semiconductor sector.",
-    "upscAngle": "Connects to India's semiconductor mission, Make in India, and economic growth.",
-    "potentialTrapFact": "The event's focus on 'Silicon to Systems' may be a distractor in MCQs."
+    "category": "International Affairs",
+    "subCategory": "India-EU Relations",
+    "ai_reason": "Discusses FTA implementation and tech cooperation, which are policy-relevant topics.",
+    "upscAngle": "International Relations (India-EU FTA, tech cooperation, and emerging tech collaboration).",
+    "potentialTrapFact": "The focus on 'emerging technologies' could be a trap—it's vague and could refer to AI, space, or defense tech, all of which are broad."
   }
 ]
