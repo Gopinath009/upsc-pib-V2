@@ -1,16 +1,58 @@
 [
   {
-    "prid": "2314188",
-    "title": "DRI seizes around 12 kg foreign-origin gold smuggled from Bangladesh worth Rs. 17 crore in a crackdown on cross border gold smuggling",
-    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2314188&reg=48&lang=1",
+    "prid": "2314297",
+    "title": "Government Cuts Import Duty on Major Edible Oils to Provide Relief to Consumers",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2314297&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Trade Policy",
+    "ai_reason": "Announcement of import duty cuts on edible oils, which is a policy change with economic implications.",
+    "upscAngle": "Economic policy, fiscal measures, and their impact on inflation and consumer welfare.",
+    "potentialTrapFact": "The exact percentage of duty cut could be misrepresented in an MCQ."
+  },
+  {
+    "prid": "2314333",
+    "title": "INS TRISHUL ARRIVES AT TOULON, FRANCE FOR THE 24th EDITION OF BILATERAL MARITIME EXERCISE VARUNA",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2314333&reg=48&lang=1",
     "date": "No Date Found",
     "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
     "isRelevant": true,
     "relevanceScore": 75,
     "category": "International Affairs",
-    "subCategory": "Cross-border smuggling",
-    "ai_reason": "Reports a significant seizure of smuggled gold, which is exam-worthy due to its international and economic implications.",
-    "upscAngle": "Connects to India's border security, smuggling trends, and economic policy (e.g., gold import/export regulations).",
-    "potentialTrapFact": "The value of the seized gold (Rs. 17 crore) could be used to test knowledge of smuggling economics or India's gold trade."
+    "subCategory": "India-France Relations",
+    "ai_reason": "Announcement of a bilateral maritime exercise, which is exam-worthy for defense diplomacy and regional security.",
+    "upscAngle": "India's defense diplomacy, maritime security, and strategic partnerships with France.",
+    "potentialTrapFact": "The 24th edition of Varuna is a biennial exercise, but the year of its inception is often misremembered in MCQs."
+  },
+  {
+    "prid": "2314294",
+    "title": "India Highlights Progress on Universal Health Coverage, Hepatitis Elimination and Sickle Cell Care at UNGA81",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2314294&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "International Affairs",
+    "subCategory": "Global Health Initiatives",
+    "ai_reason": "Discusses India's progress on universal health coverage and hepatitis elimination, which are exam-worthy global health indicators.",
+    "upscAngle": "International Relations and Global Health Governance",
+    "potentialTrapFact": "India's progress on hepatitis elimination is often conflated with WHO's global targets; candidates must distinguish between India's domestic progress and global benchmarks."
+  },
+  {
+    "prid": "2314249",
+    "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana 2.0",
+    "link": "https://www.pib.gov.in//PressReleaseDetail.aspx?PRID=2314249&reg=48&lang=1",
+    "date": "No Date Found",
+    "content": "Press Enter to open the list, then use the arrow keys to choose.\n\nSite is hosted by National Informatics Centre (NIC). Information is provided and updated by Press Information Bureau “A” wing, Shastri Bhawan, Dr. Rajendra Prasad Road, New Delhi – 110001, Phone: 23389338.",
+    "isRelevant": true,
+    "relevanceScore": 75,
+    "category": "Economy",
+    "subCategory": "Rural Development",
+    "ai_reason": "Announcement of a revised scheme with new features, likely to have policy implications",
+    "upscAngle": "Rural employment and skill development programs",
+    "potentialTrapFact": "The scheme's focus on '2.0' implies incremental changes, but MCQs may test understanding of its core objectives"
   }
 ]
